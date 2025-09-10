@@ -1,0 +1,25 @@
+#gen-shapes {
+  display: flex;
+  height: 100vh;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.square {
+  height: 100px;
+  width: 100px;
+  background-color: green;
+}
+
+.circle {
+  height: 100px;
+  width: 100px;
+  background-color: yellow;
+  border-radius: 120px;
+}
+
+.rectangle {
+  height: 100px;
+  width: 150px;
+  background-color: red;
+}
