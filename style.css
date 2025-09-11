@@ -1,25 +1,134 @@
+body {
+  background-color: brown;
+}
+
 #gen-shapes {
+/*   height: 100vh; */
   display: flex;
-  height: 100vh;
-  justify-content: space-around;
+  justify-content: flex-start;
   flex-wrap: wrap;
 }
 
 .square {
   height: 100px;
   width: 100px;
-  background-color: green;
+  background-color: rgba(0, 255, 0, 1);
+  margin: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
 }
 
 .circle {
   height: 100px;
   width: 100px;
-  background-color: yellow;
+  background-color: rgba(255, 255, 0, 1);
   border-radius: 120px;
+  margin: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
 }
 
 .rectangle {
   height: 100px;
   width: 150px;
   background-color: red;
+  background-color: rgba(255, 0, 0, 1);
+  margin: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+}
+
+#inputs {
+  width: 500px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.input-elem {
+  height: 25px;
+  width:  25px;
+}
+
+.input-class {
+  display: flex;
+  align-items: center;
+  font-size: 2rem;
+  color: brown;
+}
+
+#head {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#heading {
+  font-size: 3rem;
+  color: orange;
+}
+
+#second {
+  margin-top: 30px;
+  margin-left: 20px;
+  font-size: 1.3rem;
+  padding: 10px;
+}
+
+#no-shapes {
+  width: 70px;
+  height: 30px;
+  border-radius: 120px;
+  text-align: center;
+  font-size: 1.2rem;
+}
+
+#button-cls {
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+}
+
+#gen-button {
+  border-radius: 60px;
+  font-size: 1.4rem;
+  padding: 10px;
+}
+
+#top {
+  border: 2px solid;
+  background-color: gray;
+  padding: 20px;
+}
+
+.shape {
+  animation: shape_anim 1s linear;
+  opacity: 100%;
+}
+
+.shape:hover {
+  opacity: 20%;
+}
+
+@keyframes shape_anim {
+  0% {
+    opacity: 0%;
+    color: transparent;
+  }
+  50% {
+    transform: rotateY(180deg);
+    color: gray;
+  }
+  100% {
+    opacity: 100;
+    transform: rotateY(360deg);
+    color: black;
+  }
 }

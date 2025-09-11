@@ -4,30 +4,35 @@ const circle = document.getElementById("circle");
 const rectangle = document.getElementById("rectangle");
 const no_shapes_input = document.getElementById("no-shapes");
 const genDiv = document.getElementById("gen-shapes");
+let number = 1;
 
 genButton.onclick = () => {
     var no_shapes = Number(no_shapes_input.value);
     if (square.checked) {
         for (let i=0; i<no_shapes; i++) {
-            console.log('appendedl square');
             const node = document.createElement('div');
-            node.className = "square";
             genDiv.appendChild(node);
+            node.className = "square shape";
+
+            node.innerText = number;
+            number++
         }
     } 
     if (circle.checked) {
         for (let i=0; i<no_shapes; i++) {
-            console.log('appended circle');
             const node = document.createElement('div');
-            node.className = "circle";
+            node.className = "circle shape";
+            node.innerText = number;
+            number++;
             genDiv.appendChild(node);
         }
     } 
     if (rectangle.checked) {
         for (let i=0; i<no_shapes; i++) {
-            console.log('appended rectangle');
             const node = document.createElement('div');
-            node.className = "rectangle";
+            node.className = "rectangle shape";
+            node.innerText = number;
+            number++;
             genDiv.appendChild(node);
         }
     }

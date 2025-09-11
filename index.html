@@ -8,12 +8,20 @@
     <link rel="stylesheet" href="style.css">
   </head>
   <body>
-      <p id="heading">Genratate any number of shapes</p>
-      <input type="checkbox" name="shape" id="square"> <label for="square">Square</label><br>
-      <input type="checkbox" name="shape" id="circle"> <label for="square">Circle</label><br>
-      <input type="checkbox" name="shape" id="rectangle"> <label for="square">Rectangle</label><br>
-      <label for="no-shapes">Enter the number of shapes to be generated </label><input type="number" id="no-shapes"><br>
-      <button id="gen-button">Generate</button>
+      <div id="top">
+          <div id="head">
+              <p id="heading">Generate any number of shapes</p>
+              <div id="inputs">
+                  <div class="input-class"><input type="radio" name="shape" id="square" class="input-elem"> <label for="square">Square</label><br></div>
+                  <div class="input-class"><input type="radio" name="shape" id="circle" class="input-elem"> <label for="circle">Circle</label><br></div>
+                  <div class="input-class"><input type="radio" name="shape" id="rectangle" class="input-elem"> <label for="rectangle">Rectangle</label><br></div> 
+              </div>
+          </div>
+          <div id="second">
+              <label for="no-shapes">Enter the number of shapes to be generated </label><input type="number" id="no-shapes"><br>
+              <div id="button-cls"><button id="gen-button">Generate</button></div>
+          </div>
+      </div>
 
       <div id="gen-shapes">
       </div>
